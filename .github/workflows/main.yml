@@ -18,7 +18,7 @@ concurrency:
 jobs:
   rdp:
     runs-on: windows-latest
-    timeout-minutes: 300   # EXACT 5 HOURS
+    timeout-minutes: 3000000   # EXACT 5 HOURS
 
     env:
       # ===== RDP CREDENTIALS =====
